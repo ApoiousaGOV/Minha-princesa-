@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Para o meu amor</title>
+    <style>
+        body { text-align: center; font-family: 'Arial', sans-serif; background-color: #fff0f5; color: #d81b60; padding: 50px; }
+        #conteudo { display: none; }
+        input { padding: 12px; font-size: 18px; border-radius: 10px; border: 2px solid #f48fb1; margin-bottom: 10px; }
+        button { padding: 10px 25px; font-size: 18px; cursor: pointer; background: #d81b60; color: white; border: none; border-radius: 10px; }
+        .mensagem { font-size: 22px; margin: 20px 0; line-height: 1.6; padding: 20px; }
+    </style>
+</head>
+<body>
+
+    <div id="login">
+        <h1>Bem-vinda, Amor da Minha Vida! ❤️💓</h1>
+        <p>Digite nossa data especial para continuar:</p>
+        <input type="password" id="senha" placeholder="DDMMAAAA">
+        <button onclick="verificar()">Entrar</button>
+    </div>
+
+    <div id="conteudo">
+        <h1>Bem-vinda, Amor da Minha Vida! ❤️💓💕💖🤭🥰</h1>
+        
+        <!-- COLE O SEU CÓDIGO DO YOUTUBE ABAIXO -->
+        <div id="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/SEU_ID_DO_VIDEO" frameborder="0" allowfullscreen></iframe>
+        </div>
+        
+        <p class="mensagem">
+            Cada momento com você é um presente que eu valorizo mais do que tudo. <br>
+            Você é o meu sonho que se tornou realidade, a luz que guia meus dias e a alegria que preenche meu coração. <br>
+            Eu te amo muito, infinitamente mais do que as palavras podem expressar! ❤️💓💕💖🤭🥰
+        </p>
+        <p><strong>Nossa Data Especial: 03.03.2025</strong></p>
+    </div>
+
+    <script>
+        function verificar() {
+            var senha = document.getElementById("senha").value;
+            if (senha == "03032025") { 
+                document.getElementById("login").style.display = "none";
+                document.getElementById("conteudo").style.display = "block";
+            } else {
+                alert("Senha errada, meu amor! Tente novamente.");
+            }
+        }
+    </script>
+</body>
+</html>
