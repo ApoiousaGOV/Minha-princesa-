@@ -17,7 +17,6 @@
         p { font-size: 20px; }
         #conteudo { display: none; }
         
-        /* Aumentando o tamanho dos campos */
         input { 
             padding: 15px; 
             font-size: 20px; 
@@ -38,15 +37,30 @@
         }
         .mensagem { font-size: 22px; margin: 30px 0; line-height: 1.8; }
         
-        /* Ajustando vídeo para celular */
-        iframe { width: 100%; max-width: 560px; height: 300px; border-radius: 15px; }
+        /* Ajuste para o vídeo do YouTube */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+        }
     </style>
 </head>
 <body>
 
     <div id="login">
         <h1>Bem-vinda, Amor da Minha Vida! ❤️💓</h1>
-        <p>Digite nossa data especial:</p>
+        <p>Digite nossa data especial para continuar:</p>
         <input type="password" id="senha" placeholder="DDMMAAAA">
         <br>
         <button onclick="verificar()">Entrar</button>
@@ -55,14 +69,14 @@
     <div id="conteudo">
         <h1>Eu te amo muito! ❤️💓💕💖🤭🥰</h1>
         
-        <div id="video-container">
-            <iframe src="https://www.youtube.com/embed/SEU_ID_DO_VIDEO" frameborder="0" allowfullscreen></iframe>
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/xw9JRtGb7cs" frameborder="0" allowfullscreen></iframe>
         </div>
         
         <p class="mensagem">
             Cada momento com você é um presente que eu valorizo mais do que tudo. <br>
-            Você é o meu sonho que se tornou realidade e a alegria que preenche meu coração. <br>
-            Eu te amo muito, infinitamente! ❤️💓💕💖🤭🥰
+            Você é o meu sonho que se tornou realidade, a luz que guia meus dias e a alegria que preenche meu coração. <br>
+            Eu te amo muito, infinitamente mais do que as palavras podem expressar! ❤️💓💕💖🤭🥰
         </p>
         <p><strong>Nossa Data Especial: 03.03.2025</strong></p>
     </div>
